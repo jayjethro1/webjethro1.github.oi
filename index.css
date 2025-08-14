@@ -1,0 +1,100 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Main{
+    height: 100vh;
+    width: 100%;
+    background-image: url(backround.jpg);
+    background-size: cover;
+    background-position: center;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 30px;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+.logo{
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+span{
+    color: blue;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 25px;
+}
+nav ul li a{
+    color: rgb(48, 45, 45);
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+nav ul li a:hover{
+    color: blue;
+    transition: .4s;
+}
+.content{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+}
+h1{
+    color: rgb(0, 0, 0);
+    margin: 20px 0px 20px;
+    font-size: 80px;
+}
+h3{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+h4{
+    color: blue;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+.home-soc a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background:transparent;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    font-size: 20px;
+    color: blue;
+    text-decoration: none;
+    margin: 30px 15px 30px 0;
+}
+.home-soc a:hover{
+    background: #004aad;
+    color: blue;
+    box-shadow: 0 0 20px #004aad;
+}
+.btn-box{
+    display: inline-block;
+    padding: 12px 20px;
+    background: #004aad;
+    border-radius: 40px;
+    font-size: 16px;
+    color: black;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.btn-box:hover{
+    box-shadow: 0 0 5px #004aad,
+    0 0 25px #004aad,0 0 50px #004aad,
+    0 0 100px #004aad,0 0 200px #004aad;
+}
